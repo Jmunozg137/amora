@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños, Amora! ❤️ | De parte de Javier</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Tipografía editorial romántica y sans-serif limpia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Configuración de paleta Noche Estrellada Profunda, Dorado Cálido y Atardecer Coral -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+                        display: ['"Playfair Display"', 'Georgia', 'serif'],
+                        hand: ['"Caveat"', '"Cormorant Garamond"', 'cursive'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: {
+                            950: '#040814',
+                            900: '#081024',
+                            800: '#0F1C3D',
+                            700: '#162956',
+                        },
+                        gold: {
+                            100: '#FEF3C7',
+                            200: '#FDE68A',
+                            300: '#FCD34D',
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        },
+                        sunset: {
+                            200: '#FECDD3',
+                            300: '#FDA4AF',
+                            400: '#FB7185',
+                            500: '#F43F5E',
+                            600: '#E11D48',
+                        },
+                        ocean: {
+                            300: '#5EEAD4',
+                            400: '#2DD4BF',
+                            500: '#14B8A6',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 4s linear infinite',
+                        'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '200% center' },
+                            '100%': { backgroundPosition: '-200% center' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 25px rgba(251, 191, 36, 0.35)' },
+                            '50%': { boxShadow: '0 0 45px rgba(251, 113, 133, 0.55)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #040814;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        /* Fondo de cielo nocturno estrellado y destellos de atardecer */
+        .night-sky-bg {
+            background: radial-gradient(circle at 20% 15%, rgba(244, 63, 94, 0.14) 0%, transparent 45%),
+                        radial-gradient(circle at 80% 25%, rgba(251, 191, 36, 0.12) 0%, transparent 45%),
+                        radial-gradient(circle at 50% 85%, rgba(20, 184, 166, 0.12) 0%, transparent 50%),
+                        linear-gradient(180deg, #040814 0%, #081024 45%, #0B1530 100%);
+        }
+
+        /* Tarjetas estilo cristal estrellado */
+        .glass-card {
+            background: rgba(15, 28, 61, 0.58);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(253, 230, 138, 0.18);
+        }
+
+        .glass-card-warm {
+            background: linear-gradient(145deg, rgba(22, 41, 86, 0.74) 0%, rgba(15, 28, 61, 0.88) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(251, 191, 36, 0.32);
+        }
+
+        /* Texto dorado con brillo sutil */
+        .gold-shimmer-text {
+            background: linear-gradient(90deg, #FDE68A 0%, #FBBF24 25%, #FDA4AF 50%, #FBBF24 75%, #FDE68A 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 6s linear infinite;
+        }
+
+        /* Estilo Polaroid cálido con inclinación y elevación suave */
+        .polaroid-card {
+            background: #FCF9F2;
+            padding: 0.75rem 0.75rem 1.35rem 0.75rem;
+            border-radius: 0.65rem;
+            box-shadow: 0 18px 38px -12px rgba(0, 0, 0, 0.65), 0 0 24px rgba(251, 191, 36, 0.14);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+        }
+
+        .polaroid-card:hover {
+            transform: rotate(0deg) translateY(-8px) scale(1.03) !important;
+            box-shadow: 0 24px 48px -10px rgba(0, 0, 0, 0.75), 0 0 35px rgba(251, 113, 133, 0.3);
+            z-index: 20;
+        }
+
+        /* Efecto de tarjeta 3D volteable para el Pasaporte de Viajes */
+        .flip-card {
+            perspective: 1000px;
+            min-height: 235px;
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            min-height: 235px;
+            transition: transform 0.75s cubic-bezier(0.23, 1, 0.32, 1);
+            transform-style: preserve-3d;
+        }
+
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.5rem;
+        }
+
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Sello de cupones canjeados */
+        .stamp-badge {
+            animation: stampPop 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes stampPop {
+            0% { transform: scale(1.6) rotate(-12deg); opacity: 0; }
+            100% { transform: scale(1) rotate(-2deg); opacity: 1; }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(22px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-sunset-500 selection:text-white night-sky-bg min-h-screen relative">
+
+    <!-- Canvas de fondo para estrellas parpadeantes -->
+    <canvas id="stars-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Canvas frontal para confeti dorado y coral nativo -->
+    <canvas id="confetti-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+    <!-- ===================================================================== -->
+    <!-- 1. PANTALLA DE BIENVENIDA: SOBRE INTERACTIVO                          -->
+    <!-- ===================================================================== -->
+    <section id="welcome-screen" class="fixed inset-0 z-40 flex flex-col items-center justify-center p-5 sm:p-8 transition-all duration-700 ease-in-out">
+        <!-- Halo de luz romántica detrás del sobre -->
+        <div class="absolute w-72 h-72 sm:w-96 sm:h-96 bg-sunset-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute w-64 h-64 sm:w-80 sm:h-80 bg-gold-400/15 rounded-full blur-3xl translate-x-12 translate-y-12 pointer-events-none"></div>
+
+        <div class="max-w-md w-full glass-card-warm rounded-[2rem] p-8 sm:p-10 shadow-2xl text-center relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-300/30 text-gold-200 text-xs font-medium tracking-widest uppercase mb-7">
+                <span>✨ Un regalo especial para ti ✨</span>
+            </div>
+
+            <!-- Ícono SVG de sobre dorado romántico -->
+            <div class="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-gold-400/25 via-sunset-400/25 to-midnight-800 border border-gold-300/40 flex items-center justify-center shadow-lg animate-float">
+                <svg class="w-12 h-12 text-gold-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                </svg>
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mb-2 tracking-tight">
+                Para <span class="gold-shimmer-text italic">Amora</span> ❤️
+            </h1>
+
+            <p class="font-serif italic text-xl sm:text-2xl text-sunset-300 mb-5">
+                Feliz Cumpleaños, mi amor
+            </p>
+
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8 font-light">
+                Guardé en este rincón bajo las estrellas nuestros mejores recuerdos, mis palabras para ti y una sorpresa rumbo al paraíso.
+            </p>
+
+            <!-- Botón de apertura -->
+            <button id="open-gift-btn" onclick="openBirthdayGift()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-gold-400 via-sunset-400 to-sunset-500 hover:from-gold-300 hover:to-sunset-400 text-midnight-950 font-bold text-base sm:text-lg shadow-xl animate-pulse-glow transform transition active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer">
+                <span>Abrir tu regalo de cumpleaños ✨</span>
+            </button>
+
+            <p class="mt-6 text-xs text-gold-200/75 tracking-wider uppercase">
+                Con todo mi amor, Javier
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- CONTENIDO PRINCIPAL DE LA EXPERIENCIA                                 -->
+    <!-- ===================================================================== -->
+    <main id="main-content" class="hidden opacity-0 transition-opacity duration-1000 relative z-10">
+
+        <!-- Barra de Navegación Flotante + Control de Melodía Web Audio API -->
+        <header class="sticky top-0 z-30 bg-midnight-950/85 backdrop-blur-lg border-b border-gold-300/15">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                <a href="#historia" class="flex items-center gap-2 shrink-0">
+                    <span class="text-gold-300 text-lg">✨</span>
+                    <span class="font-display font-bold text-white text-base sm:text-lg tracking-wide">Amora & Javier</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+                    <a href="#historia" class="hover:text-gold-300 transition">13 Años</a>
+                    <a href="#carta" class="hover:text-gold-300 transition">Mi Carta</a>
+                    <a href="#galeria" class="hover:text-gold-300 transition">Momentos</a>
+                    <a href="#pasaporte" class="hover:text-gold-300 transition">Pasaporte</a>
+                    <a href="#cuponera" class="hover:text-gold-300 transition">Vales</a>
+                    <a href="#boarding-pass" class="hover:text-gold-300 transition">Recife ✈️</a>
+                </nav>
+
+                <!-- Botón Flotante de Sonido y Confeti -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <button id="audio-toggle-btn" onclick="toggleAmbientMusic()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-midnight-800/90 hover:bg-midnight-700 border border-gold-300/35 text-gold-200 text-xs font-semibold transition cursor-pointer" title="Activar o silenciar melodía romántica">
+                        <span id="audio-icon">🎵</span>
+                        <span id="audio-label" class="hidden sm:inline">Melodía activa</span>
+                    </button>
+                    <button onclick="launchCelebrationConfetti(90)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-sunset-500/20 hover:bg-sunset-500/30 border border-sunset-400/40 text-sunset-300 text-xs font-semibold transition cursor-pointer" title="Lanzar confeti">
+                        <span>🎉</span>
+                        <span class="hidden sm:inline">Celebrar</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- ================================================================= -->
+        <!-- 2. ENCABEZADO Y CONTADOR DE HISTORIA                              -->
+        <!-- ================================================================= -->
+        <section id="historia" class="pt-14 pb-20 sm:pt-20 sm:pb-24 px-4 sm:px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/10 border border-gold-300/25 text-gold-200 text-xs sm:text-sm font-medium mb-6">
+                    <span>🥂 Celebrando tu vida • Desde 2013</span>
+                </div>
+
+                <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-bold text-white leading-tight mb-5">
+                    ¡Feliz Cumpleaños, <br class="sm:hidden" />
+                    <span class="gold-shimmer-text italic">Amora</span>! ❤️
+                </h1>
+
+                <p class="max-w-2xl mx-auto text-base sm:text-xl text-slate-300 font-light leading-relaxed mb-12">
+                    Hoy celebramos tu vida, tus sueños y estos 13 años juntos construyendo recuerdos desde 2013, con 8 destinos internacionales recorridos y una nueva aventura por comenzar.
+                </p>
+
+                <!-- 4 Tarjetas con Cifras Animadas -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 text-center transform hover:-translate-y-1.5 transition duration-300">
+                        <div class="font-display text-3xl sm:text-5xl font-bold text-gold-300 mb-2">
+                            <span class="counter-num" data-target="13">0</span>
+                        </div>
+                        <div class="text-sm sm:text-base font-semibold text-white">Años juntos</div>
+                        <div class="text-xs text-slate-400 mt-1">Desde 2013</div>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 text-center transform hover:-translate-y-1.5 transition duration-300">
+                        <div class="font-display text-3xl sm:text-5xl font-bold text-sunset-400 mb-2">
+                            +<span class="counter-num" data-target="4745">0</span>
+                        </div>
+                        <div class="text-sm sm:text-base font-semibold text-white">Días de historia</div>
+                        <div class="text-xs text-slate-400 mt-1">Siempre de tu mano</div>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-6 sm:p-7 text-center transform hover:-translate-y-1.5 transition duration-300">
+                        <div class="font-display text-3xl sm:text-5xl font-bold text-ocean-300 mb-2">
+                            <span class="counter-num" data-target="8">0</span>
+                        </div>
+                        <div class="text-sm sm:text-base font-semibold text-white">Destinos recorridos</div>
+                        <div class="text-xs text-slate-400 mt-1">Sellos internacionales</div>
+                    </div>
+
+                    <div class="glass-card-warm rounded-3xl p-6 sm:p-7 text-center transform hover:-translate-y-1.5 transition duration-300 border-gold-400/50">
+                        <div class="font-display text-3xl sm:text-5xl font-bold text-gold-300 mb-2">
+                            <span class="counter-num" data-target="1">0</span>
+                        </div>
+                        <div class="text-sm sm:text-base font-semibold text-white">Nueva aventura</div>
+                        <div class="text-xs text-gold-200 mt-1">Recife nos espera 🌴</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 3. CARTA DE AMOR CENTRAL (TEXTO EXACTO DE JAVIER)                 -->
+        <!-- ================================================================= -->
+        <section id="carta" class="py-16 sm:py-24 px-4 sm:px-6 relative border-t border-gold-300/10">
+            <!-- Resplandor suave detrás de la carta -->
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="w-80 h-80 sm:w-[34rem] sm:h-[34rem] bg-gold-400/10 rounded-full blur-3xl"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto relative z-10">
+                <div class="glass-card-warm rounded-[2.25rem] p-8 sm:p-12 md:p-16 shadow-2xl border border-gold-300/35 relative overflow-hidden">
+                    <!-- Esquinas ornamentales doradas -->
+                    <div class="absolute top-4 left-4 w-8 h-8 border-t-2 border-l-2 border-gold-300/45 rounded-tl-xl pointer-events-none"></div>
+                    <div class="absolute top-4 right-4 w-8 h-8 border-t-2 border-r-2 border-gold-300/45 rounded-tr-xl pointer-events-none"></div>
+                    <div class="absolute bottom-4 left-4 w-8 h-8 border-b-2 border-l-2 border-gold-300/45 rounded-bl-xl pointer-events-none"></div>
+                    <div class="absolute bottom-4 right-4 w-8 h-8 border-b-2 border-r-2 border-gold-300/45 rounded-br-xl pointer-events-none"></div>
+
+                    <div class="text-center mb-8">
+                        <span class="inline-block text-3xl mb-3">💌</span>
+                        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-gold-300">Iluminada por las estrellas</p>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">
+                            Una carta para ti, mi amor
+                        </h2>
+                    </div>
+
+                    <!-- Texto EXACTO de Javier -->
+                    <div class="bg-midnight-950/50 rounded-2xl p-6 sm:p-9 border border-gold-200/20 shadow-inner">
+                        <p class="font-serif italic text-2xl sm:text-[1.75rem] text-gold-100 leading-relaxed sm:leading-[1.85] text-center">
+                            “Mi amor te amo mucho, sé que últimamente ha sido difícil este tiempo pero créeme que todo tendrá su recompensa, eres lo más importante en mi vida y siempre estaré muy orgulloso de ti, eres la luz de mi vida y espero que cada año sea mejor, te prometo que todo mejorará y vendrán muchas cosas buenas!! Te amo mucho!”
+                        </p>
+                    </div>
+
+                    <!-- Firma romántica -->
+                    <div class="mt-8 text-center">
+                        <p class="font-serif italic text-2xl sm:text-3xl text-sunset-300 font-semibold">
+                            Con todo mi amor, Javier ❤️
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 4. GALERÍA DE FOTOS "NUESTROS MOMENTOS FAVORITOS" (POLAROID)      -->
+        <!-- ================================================================= -->
+        <section id="galeria" class="py-16 sm:py-24 px-4 sm:px-6 border-t border-gold-300/10">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-sunset-300 font-semibold text-xs uppercase tracking-[0.22em]">Álbum Especial • Nosotros y Kross</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">
+                        Nuestros Momentos Favoritos 📸
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base font-light">
+                        Pequeños instantes que guardo en el corazón. <span class="text-gold-300 font-medium">Toca cualquier foto</span> para verla en grande.
+                    </p>
+                </div>
+
+                <!-- Grid Polaroid con 8 recuerdos -->
+                <div id="polaroid-gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-7 items-start">
+                    <!-- Renderizado dinámicamente vía JS -->
+                </div>
+
+                <!-- Opción discreta para cargar fotos locales si se abre desde otro navegador/dispositivo -->
+                <div class="mt-12 text-center">
+                    <label for="local-photo-loader" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-midnight-800/70 hover:bg-midnight-700/90 border border-gold-300/25 text-xs text-slate-300 hover:text-gold-200 transition cursor-pointer">
+                        <span>📂 ¿No cargaron las fotos HEIC en tu navegador? Toca aquí para seleccionarlas desde tu dispositivo</span>
+                    </label>
+                    <input id="local-photo-loader" type="file" multiple accept="image/*,.heic,.heif" class="hidden" onchange="handleLocalPhotoUpload(event)">
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 5. PASAPORTE DE VIAJES INTERACTIVO (TARJETAS VOLTEABLES 3D)       -->
+        <!-- ================================================================= -->
+        <section id="pasaporte" class="py-16 sm:py-24 px-4 sm:px-6 border-t border-gold-300/10">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-gold-300 font-semibold text-xs uppercase tracking-[0.2em]">Bitácora de Viajes • 8 Destinos</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">
+                        Pasaporte de Viajes Interactivo 🛂
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base font-light">
+                        Ocho destinos internacionales que ya llevan nuestra huella. <span class="text-gold-300 font-medium">Toca cada sello</span> para girar la tarjeta en 3D y leer su dedicatoria.
+                    </p>
+                </div>
+
+                <div id="passport-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Renderizado dinámicamente vía JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 6. VALES DE REGALONEO CANJEABLES                                  -->
+        <!-- ================================================================= -->
+        <section id="cuponera" class="py-16 sm:py-24 px-4 sm:px-6 border-t border-gold-300/10">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-sunset-300 font-semibold text-xs uppercase tracking-[0.2em]">Mimos Exclusivos para Ti</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">
+                        Vales de Regaloneo Canjeables 🎟️
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base font-light">
+                        Pensados para celebrar apenas vuelva del turno el próximo jueves y para disfrutar sin prisas en nuestras vacaciones.
+                    </p>
+                </div>
+
+                <div id="coupons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Renderizado dinámicamente vía JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 7. PREVIA AL EMBARQUE + PASE DE ABORDAR VIP DE CUMPLEAÑOS         -->
+        <!-- ================================================================= -->
+        <section id="boarding-pass" class="py-16 sm:py-28 px-4 sm:px-6 border-t border-gold-300/10">
+            <div class="max-w-4xl mx-auto">
+
+                <!-- Previa al Embarque: Foto frente al avión en Polaroid elegante -->
+                <div class="mb-16 text-center">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/15 border border-gold-300/35 text-gold-200 text-xs font-semibold uppercase tracking-widest mb-6">
+                        ✨ Próxima Parada • Especial Cumpleaños ✨
+                    </span>
+
+                    <div class="max-w-md mx-auto">
+                        <div onclick="openLightboxBySrc('IMG_8349.heic', '¿Lista para nuestra próxima aventura de cumpleaños? ✈️❤️')" class="polaroid-card cursor-pointer mx-auto transform -rotate-1">
+                            <div class="aspect-[4/3] w-full overflow-hidden rounded-sm bg-midnight-900">
+                                <img
+                                    id="img-airplane-preview"
+                                    src="IMG_8349.heic"
+                                    alt="Amora y Javier sonriendo frente al avión"
+                                    class="w-full h-full object-cover transition duration-500 hover:scale-105"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/800x600/0F1C3D/FDE68A?text=IMG_8349.heic+%E2%9C%88%EF%B8%8F';"
+                                />
+                            </div>
+                            <p class="font-hand text-2xl sm:text-3xl text-midnight-900 font-bold mt-4 px-2 leading-snug">
+                                ¿Lista para nuestra próxima aventura de cumpleaños? ✈️❤️
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pase de Abordar VIP (Exclusivo Cumpleaños) -->
+                <div class="rounded-[2rem] overflow-hidden shadow-2xl border border-gold-300/40 bg-gradient-to-br from-midnight-800 via-midnight-900 to-midnight-950">
+                    <!-- Encabezado Dorado / Coral -->
+                    <div class="bg-gradient-to-r from-gold-400 via-sunset-400 to-sunset-500 px-6 sm:px-10 py-5 text-midnight-950 flex flex-wrap items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-7 h-7 text-midnight-950 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                            </svg>
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-[0.2em] block opacity-85">PASE DE ABORDAR VIP • ESPECIAL CUMPLEAÑOS</span>
+                                <span class="font-display font-bold text-lg sm:text-xl">Primera Clase de Cumpleaños 🎂✨</span>
+                            </div>
+                        </div>
+                        <span class="px-3.5 py-1 rounded-full bg-midnight-950/15 font-bold text-xs tracking-wider uppercase">
+                            BOARDING PASS VIP
+                        </span>
+                    </div>
+
+                    <!-- Cuerpo del Boleto -->
+                    <div class="p-6 sm:p-10">
+                        <!-- Ruta SCL -> REC -->
+                        <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b-2 border-dashed border-gold-300/25">
+                            <div class="text-center md:text-left">
+                                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">ORIGEN</span>
+                                <div class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">SCL</div>
+                                <div class="text-sm font-semibold text-gold-300">Santiago • Chile</div>
+                            </div>
+
+                            <!-- Línea de vuelo con avión -->
+                            <div class="flex flex-col items-center justify-center flex-1 w-full max-w-xs">
+                                <div class="flex items-center w-full gap-2 text-gold-300">
+                                    <span class="h-2.5 w-2.5 rounded-full bg-gold-300"></span>
+                                    <div class="flex-1 border-t-2 border-dashed border-gold-300/40"></div>
+                                    <svg class="w-7 h-7 text-sunset-400 transform rotate-90" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                                    </svg>
+                                    <div class="flex-1 border-t-2 border-dashed border-gold-300/40"></div>
+                                    <span class="h-2.5 w-2.5 rounded-full bg-ocean-300"></span>
+                                </div>
+                                <span class="text-xs font-medium text-ocean-300 mt-2 bg-ocean-400/10 border border-ocean-300/20 px-3 py-1 rounded-full">
+                                    Rumbo al Paraíso 🇧🇷
+                                </span>
+                            </div>
+
+                            <div class="text-center md:text-right">
+                                <span class="text-xs font-semibold text-sunset-300 uppercase tracking-widest">DESTINO</span>
+                                <div class="font-display text-3xl sm:text-4xl font-bold text-ocean-300 mt-1">REC</div>
+                                <div class="text-sm font-medium text-slate-200">Recife • Porto de Galinhas & Maragogi</div>
+                            </div>
+                        </div>
+
+                        <!-- Información del Boleto -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 py-8 border-b border-gold-300/15">
+                            <div>
+                                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Pasajera</span>
+                                <span class="font-serif text-2xl font-bold text-gold-200">Amora ❤️</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Acompañante</span>
+                                <span class="font-serif text-2xl font-bold text-white">Javier</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Clase</span>
+                                <span class="text-sm font-bold text-sunset-300">Primera Clase de Cumpleaños</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Motivo</span>
+                                <span class="text-sm font-bold text-ocean-300">Celebrar tu vida en el paraíso 🌴🎂</span>
+                            </div>
+                        </div>
+
+                        <!-- Botón Interactivo de Confirmación -->
+                        <div class="mt-8 text-center">
+                            <button id="confirm-boarding-btn" onclick="confirmParadiseBoarding()" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-ocean-400 via-ocean-500 to-gold-400 hover:from-ocean-300 hover:to-gold-300 text-midnight-950 font-bold text-base sm:text-lg shadow-xl shadow-ocean-500/25 transform transition active:scale-95 cursor-pointer inline-flex items-center justify-center gap-2.5">
+                                <span>Confirmar Embarque de Cumpleaños ✈️</span>
+                            </button>
+
+                            <!-- Mensaje emotivo de confirmación -->
+                            <div id="boarding-success-message" class="hidden mt-7 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-sunset-500/15 via-gold-400/15 to-ocean-400/15 border border-gold-300/40 text-center fade-in-up">
+                                <div class="text-3xl mb-3">🥂🌴🌊🎂</div>
+                                <h3 class="font-display text-2xl sm:text-3xl font-bold text-gold-200 mb-3">
+                                    ¡Embarque de Cumpleaños Confirmado!
+                                </h3>
+                                <p class="font-serif italic text-xl sm:text-2xl text-white max-w-xl mx-auto leading-relaxed">
+                                    “¡Prepara tus lentes de sol y esa sonrisa hermosa, Amora! Nos vamos a celebrar tu vida entre las aguas cristalinas de Recife, Porto de Galinhas y Maragogi. ¡Te amo infinito!”
+                                </p>
+                                <p class="text-xs text-gold-300 uppercase tracking-widest mt-4 font-semibold">
+                                    Con todo mi amor, Javier ❤️
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Romántico -->
+        <footer class="py-10 px-4 text-center border-t border-gold-300/10 bg-midnight-950/60">
+            <p class="font-display text-lg text-gold-200 mb-1">¡Feliz Cumpleaños, Amora! ❤️</p>
+            <p class="text-xs text-slate-400">Hecho con todo mi amor para ti • Javier</p>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL LIGHTBOX A PANTALLA COMPLETA PARA LAS FOTOS                     -->
+    <!-- ===================================================================== -->
+    <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-midnight-950/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-8" onclick="closeLightbox(event)">
+        <button onclick="closeLightbox()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-12 h-12 rounded-full bg-midnight-800/90 hover:bg-sunset-500 text-white border border-gold-300/30 flex items-center justify-center text-2xl transition cursor-pointer z-20" aria-label="Cerrar foto">
+            &times;
+        </button>
+
+        <!-- Botones Anterior / Siguiente -->
+        <button id="lightbox-prev" onclick="navigateLightbox(-1, event)" class="hidden sm:flex absolute left-4 sm:left-8 w-12 h-12 rounded-full bg-midnight-800/80 hover:bg-gold-400 hover:text-midnight-950 text-gold-200 border border-gold-300/30 items-center justify-center text-2xl transition cursor-pointer z-20" aria-label="Foto anterior">
+            ‹
+        </button>
+        <button id="lightbox-next" onclick="navigateLightbox(1, event)" class="hidden sm:flex absolute right-4 sm:right-8 w-12 h-12 rounded-full bg-midnight-800/80 hover:bg-gold-400 hover:text-midnight-950 text-gold-200 border border-gold-300/30 items-center justify-center text-2xl transition cursor-pointer z-20" aria-label="Siguiente foto">
+            ›
+        </button>
+
+        <div class="max-w-3xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+            <div class="bg-[#FCF9F2] p-3 sm:p-4 pb-6 rounded-xl shadow-2xl max-h-[82vh] flex flex-col items-center">
+                <img id="lightbox-img" src="" alt="Recuerdo ampliado" class="max-h-[68vh] w-auto object-contain rounded-md" />
+                <p id="lightbox-caption" class="font-hand text-2xl sm:text-3xl text-midnight-900 font-bold text-center mt-4 px-3"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: GALERÍA, LIGHTBOX, PASAPORTE, VALES, ESTRELLAS Y AUDIO    -->
+    <!-- ===================================================================== -->
+    <script>
+        // =====================================================================
+        // 1. DATOS DE LA GALERÍA "NUESTROS MOMENTOS FAVORITOS" (8 FOTOS)
+        // =====================================================================
+        const galleryPhotos = [
+            {
+                file: "IMG_9135.heic",
+                caption: "Siempre juntos, mi lugar favorito",
+                rotate: "-2.5deg"
+            },
+            {
+                file: "IMG_5115.heic",
+                caption: "Esa sonrisa que ilumina todo",
+                rotate: "2deg"
+            },
+            {
+                file: "IMG_4109.heic",
+                caption: "Aventuras y naturaleza contigo",
+                rotate: "-1.5deg"
+            },
+            {
+                file: "IMG_9197.heic",
+                caption: "Puro amor en casa",
+                rotate: "2.5deg"
+            },
+            {
+                file: "IMG_9205.heic",
+                caption: "Los mejores abrazos",
+                rotate: "-2deg"
+            },
+            {
+                file: "IMG_5428.heic",
+                caption: "Nuestros paseos felices",
+                rotate: "1.8deg"
+            },
+            {
+                file: "cfbf0da5-1504-47b2-af57-277e0d30c355.jpeg",
+                caption: "El superhéroe de la casa también te celebra",
+                rotate: "-2.2deg"
+            },
+            {
+                file: "980400c9-19e0-41d0-8bfe-237465fe2e7e.jpeg",
+                caption: "Esperándote siempre con alegría",
+                rotate: "2.2deg"
+            }
+        ];
+
+        // Mapa de URLs dinámicas si el usuario carga archivos locales
+        const customObjectUrls = {};
+        let currentLightboxIndex = -1;
+
+        function getPhotoSrc(filename) {
+            return customObjectUrls[filename] || filename;
+        }
+
+        function renderPolaroidGallery() {
+            const container = document.getElementById('polaroid-gallery');
+            container.innerHTML = galleryPhotos.map((photo, index) => {
+                const safeText = encodeURIComponent(photo.caption);
+                const fallbackUrl = `https://placehold.co/600x720/0F1C3D/FDE68A?text=${safeText}`;
+                return `
+                    <figure
+                        onclick="openLightbox(${index})"
+                        style="transform: rotate(${photo.rotate});"
+                        class="polaroid-card cursor-pointer group"
+                    >
+                        <div class="aspect-[4/5] w-full overflow-hidden rounded-sm bg-midnight-900 relative">
+                            <img
+                                src="${getPhotoSrc(photo.file)}"
+                                alt="${photo.caption}"
+                                loading="lazy"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-105"
+                                onerror="this.onerror=null; this.src='${fallbackUrl}';"
+                            />
+                        </div>
+                        <figcaption class="font-hand text-[22px] sm:text-2xl text-midnight-900 font-bold text-center mt-3.5 px-1 leading-tight">
+                            ${photo.caption}
+                        </figcaption>
+                    </figure>
+                `;
+            }).join('');
+        }
+
+        // Permitir cargar fotos desde el dispositivo si el navegador no resuelve rutas relativas
+        function handleLocalPhotoUpload(event) {
+            const files = Array.from(event.target.files || []);
+            if (!files.length) return;
+
+            files.forEach(file => {
+                const objectUrl = URL.createObjectURL(file);
+                customObjectUrls[file.name] = objectUrl;
+                // También actualizar la foto del avión si coincide
+                if (file.name.toLowerCase() === 'img_8349.heic' || file.name.toLowerCase().includes('8349')) {
+                    const airplaneImg = document.getElementById('img-airplane-preview');
+                    if (airplaneImg) airplaneImg.src = objectUrl;
+                    customObjectUrls['IMG_8349.heic'] = objectUrl;
+                }
+            });
+
+            renderPolaroidGallery();
+            launchCelebrationConfetti(50);
+        }
+
+        // =====================================================================
+        // 2. LIGHTBOX INTERACTIVO
+        // =====================================================================
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            const photo = galleryPhotos[index];
+            const lightbox = document.getElementById('photo-lightbox');
+            const img = document.getElementById('lightbox-img');
+            const caption = document.getElementById('lightbox-caption');
+            const prevBtn = document.getElementById('lightbox-prev');
+            const nextBtn = document.getElementById('lightbox-next');
+
+            const fallbackUrl = `https://placehold.co/800x900/0F1C3D/FDE68A?text=${encodeURIComponent(photo.caption)}`;
+            img.onerror = function () {
+                this.onerror = null;
+                this.src = fallbackUrl;
+            };
+            img.src = getPhotoSrc(photo.file);
+            caption.textContent = photo.caption;
+
+            prevBtn.classList.remove('hidden');
+            nextBtn.classList.remove('hidden');
+            lightbox.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openLightboxBySrc(file, text) {
+            currentLightboxIndex = -1;
+            const lightbox = document.getElementById('photo-lightbox');
+            const img = document.getElementById('lightbox-img');
+            const caption = document.getElementById('lightbox-caption');
+            const prevBtn = document.getElementById('lightbox-prev');
+            const nextBtn = document.getElementById('lightbox-next');
+
+            const fallbackUrl = `https://placehold.co/800x600/0F1C3D/FDE68A?text=${encodeURIComponent(text)}`;
+            img.onerror = function () {
+                this.onerror = null;
+                this.src = fallbackUrl;
+            };
+            img.src = getPhotoSrc(file);
+            caption.textContent = text;
+
+            prevBtn.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+            lightbox.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function navigateLightbox(direction, event) {
+            if (event) event.stopPropagation();
+            if (currentLightboxIndex === -1) return;
+            const nextIdx = (currentLightboxIndex + direction + galleryPhotos.length) % galleryPhotos.length;
+            openLightbox(nextIdx);
+        }
+
+        function closeLightbox(event) {
+            if (event && event.target.id !== 'photo-lightbox') return;
+            const lightbox = document.getElementById('photo-lightbox');
+            lightbox.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Cerrar lightbox con tecla Escape o navegar con flechas
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('photo-lightbox');
+            if (lightbox.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+
+        // =====================================================================
+        // 3. PASAPORTE DE VIAJES INTERACTIVO (8 DESTINOS VOLTEABLES 3D)
+        // =====================================================================
+        const destinationsData = [
+            {
+                city: "Río de Janeiro",
+                subtitle: "Cristo, playas y samba",
+                country: "Brasil 🇧🇷",
+                emoji: "🏖️",
+                memory: "Entre atardeceres dorados y playas inolvidables, confirmamos que contigo cualquier horizonte brilla el doble. ¡Y pronto volvemos a Brasil!"
+            },
+            {
+                city: "Salvador de Bahía",
+                subtitle: "Color, magia y alegría",
+                country: "Brasil 🇧🇷",
+                emoji: "🥁",
+                memory: "Sus calles llenas de color, ritmo y brisa tibia nos regalaron sonrisas eternas. Viajar contigo siempre tiene la música más bonita."
+            },
+            {
+                city: "New York",
+                subtitle: "Luces, rascacielos y sueños",
+                country: "Estados Unidos 🇺🇸",
+                emoji: "🗽",
+                memory: "Caminar de tu mano entre millones de luces y sueños compartidos me enseñó que en cualquier rincón del mundo mi hogar eres tú."
+            },
+            {
+                city: "Punta Cana",
+                subtitle: "Aguas turquesas y descanso",
+                country: "Rep. Dominicana 🇩🇴",
+                emoji: "🥥",
+                memory: "Mar turquesa, calma y abrazos frente al mar. Despertar a tu lado en el paraíso es mi definición favorita de felicidad."
+            },
+            {
+                city: "Ecuador",
+                subtitle: "Mitad del mundo y aventura",
+                country: "Ecuador 🇪🇨",
+                emoji: "🌎",
+                memory: "En la mitad del mundo celebramos nuestro espíritu aventurero. No existe latitud que supere lo hermoso que es recorrer la vida contigo."
+            },
+            {
+                city: "Perú",
+                subtitle: "Historia, sabores y paisajes únicos",
+                country: "Perú 🇵🇪",
+                emoji: "🏔️",
+                memory: "Entre historia milenaria, sabores inolvidables y montañas mágicas, cada paso a tu lado se vuelve un recuerdo para siempre."
+            },
+            {
+                city: "Curazao",
+                subtitle: "Calas escondidas y aguas cristalinas",
+                country: "Caribe 🇨🇼",
+                emoji: "🐠",
+                memory: "Cada cala escondida y cada baño en sus aguas cristalinas fue un recordatorio de lo felices que somos siendo cómplices de viaje."
+            },
+            {
+                city: "Aruba",
+                subtitle: "Isla feliz y brisa eterna",
+                country: "Caribe 🇦🇼",
+                emoji: "☀️",
+                memory: "En la isla feliz descubrí que el verdadero paraíso no está en el mapa, sino en verte sonreír tranquila, plena y radiante."
+            }
+        ];
+
+        function renderPassportCards() {
+            const grid = document.getElementById('passport-grid');
+            grid.innerHTML = destinationsData.map((item, idx) => `
+                <div class="flip-card cursor-pointer group" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <!-- Cara Frontal -->
+                        <div class="flip-card-front glass-card p-6 flex flex-col justify-between border border-gold-300/25 group-hover:border-gold-300/60 transition-colors">
+                            <div class="flex items-center justify-between">
+                                <span class="text-3xl">${item.emoji}</span>
+                                <span class="px-2.5 py-1 rounded-full bg-gold-400/15 border border-gold-300/30 text-gold-200 text-[10px] font-bold uppercase tracking-widest">
+                                    Sello #0${idx + 1}
+                                </span>
+                            </div>
+                            <div class="my-3">
+                                <span class="text-xs text-ocean-300 font-medium block mb-1">${item.country}</span>
+                                <h3 class="font-display text-2xl font-bold text-white leading-tight">${item.city}</h3>
+                                <p class="text-xs text-slate-300 mt-1.5 font-light">${item.subtitle}</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-3 border-t border-gold-300/15 text-xs text-gold-300 font-medium">
+                                <span>Tocar para girar 3D</span>
+                                <span class="group-hover:translate-x-1 transition-transform">↻</span>
+                            </div>
+                        </div>
+
+                        <!-- Cara Trasera -->
+                        <div class="flip-card-back glass-card-warm p-6 flex flex-col justify-between border-2 border-sunset-400/50 text-center">
+                            <div class="text-xs font-bold uppercase tracking-widest text-gold-300">
+                                ${item.city} • Nosotros ❤️
+                            </div>
+                            <p class="font-serif italic text-base sm:text-[17px] text-white leading-relaxed my-auto">
+                                “${item.memory}”
+                            </p>
+                            <div class="text-[11px] text-sunset-300 font-medium">
+                                Y seguiremos sumando sellos juntos ✨
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // =====================================================================
+        // 4. VALES DE REGALONEO CANJEABLES (ADAPTADOS AL TURNO Y VIAJE)
+        // =====================================================================
+        const couponsData = [
+            {
+                emoji: "🕯️",
+                title: "Noche de Cena & Regaloneo al Volver",
+                desc: "Para celebrar como te mereces apenas llegue del turno el próximo jueves.",
+                redeemed: false
+            },
+            {
+                emoji: "🥥",
+                title: "Agua de Coco y Relajo Frente al Mar",
+                desc: "Para desconectarnos del mundo en Porto de Galinhas y Maragogi.",
+                redeemed: false
+            },
+            {
+                emoji: "💆‍♀️",
+                title: "Masaje Relajante",
+                desc: "En el paraíso o en casa, para soltar todo el cansancio de estos meses.",
+                redeemed: false
+            },
+            {
+                emoji: "✨",
+                title: "Un Día 100% a Tu Medida",
+                desc: "Sin horarios ni preocupaciones, cuando tú decidas usarlo.",
+                redeemed: false
+            }
+        ];
+
+        function renderCoupons() {
+            const grid = document.getElementById('coupons-grid');
+            grid.innerHTML = couponsData.map((coupon, index) => `
+                <div class="rounded-3xl p-6 sm:p-7 transition-all relative overflow-hidden ${
+                    coupon.redeemed
+                    ? 'glass-card-warm border-2 border-gold-400/75 shadow-lg shadow-gold-500/10'
+                    : 'glass-card border border-dashed border-gold-300/35 hover:border-sunset-400/70'
+                }">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl shrink-0 ${
+                            coupon.redeemed
+                            ? 'bg-gradient-to-br from-gold-400 to-sunset-400 text-midnight-950 shadow-lg'
+                            : 'bg-midnight-800/90 border border-gold-300/20'
+                        }">
+                            ${coupon.emoji}
+                        </div>
+                        <div class="flex-1">
+                            <span class="text-[11px] font-bold uppercase tracking-widest block mb-1 ${
+                                coupon.redeemed ? 'text-gold-300' : 'text-sunset-300'
+                            }">
+                                ${coupon.redeemed ? 'Vale Activado' : 'Vale de Cumpleaños'}
+                            </span>
+                            <h3 class="font-display text-xl font-bold text-white leading-snug mb-2">
+                                ${coupon.title}
+                            </h3>
+                            <p class="text-slate-300 text-sm font-light leading-relaxed mb-5">
+                                ${coupon.desc}
+                            </p>
+
+                            <button
+                                onclick="redeemCoupon(${index})"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition transform active:scale-95 cursor-pointer ${
+                                    coupon.redeemed
+                                    ? 'bg-gold-400/20 border border-gold-300 text-gold-200 stamp-badge'
+                                    : 'bg-gradient-to-r from-sunset-500 to-gold-400 hover:from-sunset-400 hover:to-gold-300 text-midnight-950 shadow-md'
+                                }"
+                            >
+                                <span>${coupon.redeemed ? '¡Vale Canjeado! ❤️' : 'Canjear Vale ✨'}</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function redeemCoupon(index) {
+            if (!couponsData[index].redeemed) {
+                couponsData[index].redeemed = true;
+                renderCoupons();
+                launchCelebrationConfetti(55);
+            }
+        }
+
+        // =====================================================================
+        // 5. ANIMACIÓN DE CIFRAS DEL CONTADOR
+        // =====================================================================
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter-num');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 1800;
+                const startTime = performance.now();
+
+                function update(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const ease = 1 - Math.pow(1 - progress, 3);
+                    const currentVal = Math.floor(ease * target);
+                    counter.textContent = currentVal.toLocaleString('es-CL');
+
+                    if (progress < 1) {
+                        requestAnimationFrame(update);
+                    } else {
+                        counter.textContent = target.toLocaleString('es-CL');
+                    }
+                }
+                requestAnimationFrame(update);
+            });
+        }
+
+        // =====================================================================
+        // 6. MELODÍA ROMÁNTICA SUAVE CON WEB AUDIO API
+        // =====================================================================
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let melodyInterval = null;
+
+        const romanticNotes = [
+            261.63, 329.63, 392.00, 493.88,
+            440.00, 392.00, 329.63, 293.66,
+            349.23, 440.00, 523.25, 493.88,
+            392.00, 329.63, 293.66, 261.63
+        ];
+        let noteStep = 0;
+
+        function playSoftNote(freq) {
+            if (!audioCtx || !isMusicPlaying) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.045, now + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.45);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            osc.stop(now + 1.5);
+        }
+
+        function startAmbientMusic() {
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                isMusicPlaying = true;
+                updateAudioButtonUI();
+
+                playSoftNote(romanticNotes[noteStep % romanticNotes.length]);
+                noteStep++;
+
+                if (melodyInterval) clearInterval(melodyInterval);
+                melodyInterval = setInterval(() => {
+                    if (isMusicPlaying) {
+                        playSoftNote(romanticNotes[noteStep % romanticNotes.length]);
+                        noteStep++;
+                    }
+                }, 760);
+            } catch (e) {
+                isMusicPlaying = false;
+                updateAudioButtonUI();
+            }
+        }
+
+        function toggleAmbientMusic() {
+            if (isMusicPlaying) {
+                isMusicPlaying = false;
+                if (melodyInterval) clearInterval(melodyInterval);
+            } else {
+                startAmbientMusic();
+            }
+            updateAudioButtonUI();
+        }
+
+        function updateAudioButtonUI() {
+            const icon = document.getElementById('audio-icon');
+            const label = document.getElementById('audio-label');
+            if (isMusicPlaying) {
+                icon.textContent = '🎵';
+                label.textContent = 'Melodía activa';
+            } else {
+                icon.textContent = '🔇';
+                label.textContent = 'Activar melodía';
+            }
+        }
+
+        // =====================================================================
+        // 7. APERTURA DEL REGALO Y CONFIRMACIÓN DE EMBARQUE
+        // =====================================================================
+        function openBirthdayGift() {
+            const welcome = document.getElementById('welcome-screen');
+            const main = document.getElementById('main-content');
+
+            startAmbientMusic();
+            launchCelebrationConfetti(120);
+
+            welcome.classList.add('opacity-0', 'scale-105', 'pointer-events-none');
+            setTimeout(() => {
+                welcome.classList.add('hidden');
+                main.classList.remove('hidden');
+                void main.offsetWidth;
+                main.classList.remove('opacity-0');
+                animateCounters();
+            }, 650);
+        }
+
+        function confirmParadiseBoarding() {
+            const btn = document.getElementById('confirm-boarding-btn');
+            const successBox = document.getElementById('boarding-success-message');
+
+            btn.innerHTML = '<span>¡Embarque Confirmado! Nos vemos en Recife 🌴🎂</span>';
+            btn.classList.remove('from-ocean-400', 'via-ocean-500', 'to-gold-400');
+            btn.classList.add('from-gold-300', 'via-sunset-400', 'to-sunset-500');
+
+            successBox.classList.remove('hidden');
+            launchCelebrationConfetti(140);
+        }
+
+        // =====================================================================
+        // 8. CANVAS DE ESTRELLAS PARPADEANTES + CONFETI DORADO Y CORAL
+        // =====================================================================
+        const starsCanvas = document.getElementById('stars-canvas');
+        const starsCtx = starsCanvas.getContext('2d');
+        let stars = [];
+
+        function initStars() {
+            starsCanvas.width = window.innerWidth;
+            starsCanvas.height = window.innerHeight;
+            stars = [];
+            const count = Math.min(140, Math.floor((starsCanvas.width * starsCanvas.height) / 9000));
+            for (let i = 0; i < count; i++) {
+                stars.push({
+                    x: Math.random() * starsCanvas.width,
+                    y: Math.random() * starsCanvas.height,
+                    radius: Math.random() * 1.6 + 0.3,
+                    alpha: Math.random(),
+                    speed: Math.random() * 0.015 + 0.004,
+                    isGold: Math.random() > 0.65
+                });
+            }
+        }
+
+        function animateStars() {
+            starsCtx.clearRect(0, 0, starsCanvas.width, starsCanvas.height);
+            stars.forEach(star => {
+                star.alpha += star.speed;
+                if (star.alpha >= 1 || star.alpha <= 0.15) star.speed *= -1;
+
+                starsCtx.beginPath();
+                starsCtx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+                starsCtx.fillStyle = star.isGold
+                    ? `rgba(253, 230, 138, ${star.alpha})`
+                    : `rgba(255, 255, 255, ${star.alpha * 0.85})`;
+                starsCtx.fill();
+            });
+            requestAnimationFrame(animateStars);
+        }
+
+        const confettiCanvas = document.getElementById('confetti-canvas');
+        const confettiCtx = confettiCanvas.getContext('2d');
+        let confettiParticles = [];
+        let confettiAnimRunning = false;
+
+        function resizeCanvases() {
+            initStars();
+            confettiCanvas.width = window.innerWidth;
+            confettiCanvas.height = window.innerHeight;
+        }
+
+        function launchCelebrationConfetti(amount = 85) {
+            const palette = ['#FBBF24', '#FDE68A', '#FB7185', '#F43F5E', '#5EEAD4', '#FDA4AF'];
+            for (let i = 0; i < amount; i++) {
+                confettiParticles.push({
+                    x: confettiCanvas.width * (0.15 + Math.random() * 0.7),
+                    y: confettiCanvas.height * 0.42,
+                    vx: (Math.random() - 0.5) * 14,
+                    vy: (Math.random() - 0.85) * 15,
+                    size: Math.random() * 7 + 4,
+                    color: palette[Math.floor(Math.random() * palette.length)],
+                    rotation: Math.random() * 360,
+                    rotSpeed: (Math.random() - 0.5) * 10,
+                    gravity: 0.28,
+                    opacity: 1
+                });
+            }
+            if (!confettiAnimRunning) {
+                confettiAnimRunning = true;
+                animateConfetti();
+            }
+        }
+
+        function animateConfetti() {
+            confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+            confettiParticles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += p.gravity;
+                p.vx *= 0.99;
+                p.rotation += p.rotSpeed;
+                p.opacity -= 0.008;
+
+                confettiCtx.save();
+                confettiCtx.translate(p.x, p.y);
+                confettiCtx.rotate((p.rotation * Math.PI) / 180);
+                confettiCtx.globalAlpha = Math.max(0, p.opacity);
+                confettiCtx.fillStyle = p.color;
+                confettiCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+                confettiCtx.restore();
+            });
+
+            confettiParticles = confettiParticles.filter(p => p.opacity > 0 && p.y < confettiCanvas.height + 30);
+
+            if (confettiParticles.length > 0) {
+                requestAnimationFrame(animateConfetti);
+            } else {
+                confettiAnimRunning = false;
+            }
+        }
+
+        // Inicializar todo al cargar la página
+        window.addEventListener('resize', resizeCanvases);
+        window.addEventListener('DOMContentLoaded', () => {
+            resizeCanvases();
+            animateStars();
+            renderPolaroidGallery();
+            renderPassportCards();
+            renderCoupons();
+        });
+    </script>
+</body>
+</html>
